@@ -60,5 +60,6 @@ const tocar = () => v.play().then(() => $("#tocar").hidden = true).catch(() => $
 v.addEventListener("ended", liberar);
 v.addEventListener("error", liberar); // se o arquivo falhar, o visitante não fica preso
 $("#tocar").onclick = tocar;
+$("#pular").onclick = liberar;
 document.addEventListener("visibilitychange", () => { if (travado && !document.hidden) tocar(); });
 tocar();
