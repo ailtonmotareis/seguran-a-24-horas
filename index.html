@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Segurança 24 Horas | Instalação de câmeras</title>
+<meta name="claude:search" content="Site da Segurança 24 Horas, empresa de instalação de câmeras de segurança. Abre com um vídeo em tela cheia e mostra três modelos de câmera em preto e branco, serviços, galeria e pedido de orçamento pelo WhatsApp.">
+<meta name="description" content="Instalação profissional de câmeras de segurança para residências, comércios e empresas.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro">
+  <div class="fundo"></div>
+  <video id="video" src="video/abertura.mp4" autoplay muted playsinline preload="auto" disablepictureinpicture></video>
+  <button class="ctrl" id="tocar" type="button" hidden>Tocar vídeo</button>
+</div>
+
+<header>
+  <a class="logo" href="#inicio"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5z"/><rect x="8.500" y="11" width="7" height="5.500" rx="1"/><path d="M10 11V9.500a2 2 0 014 0V11"/></svg><span>SEGURANÇA<b>24 HORAS</b></span></a>
+  <button id="menu" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <nav><a href="#inicio">Início</a><a href="#cameras">Nossas Câmeras</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre Nós</a><a class="btn" href="#orcamento">Solicitar Orçamento</a></nav>
+</header>
+
+<main>
+<section id="inicio">
+  <div><h1>PROTEJA O QUE MAIS IMPORTA!</h1>
+  <p>Instalação profissional de câmeras de segurança para residências, comércios e empresas.</p>
+  <a class="btn zap" data-msg="Olá! Gostaria de solicitar um orçamento de câmeras de segurança.">SOLICITAR ORÇAMENTO PELO WHATSAPP</a></div>
+  <div class="visor"><img src="img/m2-preta.webp" alt="Câmera Wi-Fi preta Segurança 24 Horas"></div>
+</section>
+
+<section id="cameras" class="claro">
+  <h2>Nossas Câmeras</h2><p>Três modelos, cada um em preto ou branco. Valores informados mediante orçamento.</p>
+  <div class="grid modelos" id="modelos"></div>
+</section>
+
+<section id="monitoramento">
+  <h2>MONITORAMENTO E SEGURANÇA EM TEMPO REAL</h2>
+  <p>Tenha mais tranquilidade sabendo que seu patrimônio está protegido. Trabalhamos com soluções modernas de segurança eletrônica para acompanhar e proteger os ambientes mais importantes para você.</p>
+  <img id="central" src="img/central.webp" loading="lazy" alt="Central de monitoramento com várias telas">
+</section>
+
+<section id="servicos" class="sec2"><h2>Serviços</h2><div class="grid" id="lista"></div></section>
+
+<section id="sobre">
+  <h2>Sobre Nós</h2>
+  <p style="max-width:65ch">A Segurança 24 Horas instala câmeras de segurança em residências, comércios e empresas. Ajudamos você a escolher o modelo e a quantidade de câmeras para o seu espaço, fazemos a instalação e cuidamos da manutenção do sistema.</p>
+</section>
+
+<section id="galeria" class="sec2"><h2>Galeria</h2><div class="galeria" id="fotos"></div></section>
+
+<section id="orcamento" class="claro">
+  <h2>PEÇA SEU ORÇAMENTO!</h2><p>Preencha os dados e envie a mensagem pronta pelo WhatsApp.</p>
+  <form id="form">
+    <label>Nome completo<input name="Nome" required autocomplete="name"></label>
+    <label>Telefone / WhatsApp<input name="Telefone" type="tel" required autocomplete="tel" pattern="[\d\s\(\)\+\-]{10,20}" title="Informe o DDD e o número"></label>
+    <label>Tipo de instalação<select name="Tipo de instalação" required><option value="">Selecione</option><option>Residencial</option><option>Comercial</option><option>Empresarial</option></select></label>
+    <label>Quantidade aproximada de câmeras<input name="Quantidade de câmeras" type="number" min="1" required></label>
+    <label>Modelo de câmera desejado<select name="Modelo" id="modelo"><option>Ainda não sei</option></select></label>
+    <label>Cidade e bairro<input name="Cidade e bairro" required></label>
+    <label class="full">Descreva o que você precisa<textarea name="Necessidade" rows="4" required></textarea></label>
+    <button class="btn full" id="enviar" type="button">ENVIAR SOLICITAÇÃO</button>
+    <p class="full" id="aviso" role="status" hidden>Se o WhatsApp não abriu, <a id="reserva" target="_blank" rel="noopener"><u>toque aqui para enviar</u></a>.</p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="grid">
+    <div><h3>SEGURANÇA 24 HORAS</h3><p>Instalação e manutenção de câmeras de segurança para residências, comércios e empresas.</p></div>
+    <div><h3>Navegação</h3><a href="#inicio">Início</a><a href="#cameras">Nossas Câmeras</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre Nós</a><a href="#orcamento">Solicitar Orçamento</a></div>
+    <div><h3>Contato</h3><a class="zap fone" data-msg="Olá! Vim pelo site."></a></div>
+  </div>
+  <p class="frase">SEGURANÇA E TRANQUILIDADE PARA VOCÊ E SUA FAMÍLIA.</p>
+  <p>© <span id="ano"></span> Segurança 24 Horas. Todos os direitos reservados.</p>
+</footer>
+
+<a id="zap" class="zap" data-msg="Olá! Vim pelo site e quero falar com vocês." aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.700-5A9 9 0 118 19.300z"/><path d="M8.500 8c0 4 3.500 7.500 7.500 7.500l1-2-2.500-1-1 1c-1.500-.6-2.400-1.500-3-3l1-1-1-2.500z"/></svg></a>
+<dialog id="zoom"><img alt=""></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
