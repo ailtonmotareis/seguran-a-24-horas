@@ -16,7 +16,7 @@ svg{width:34px;height:34px;fill:none;stroke:var(--blue);stroke-width:1.7;stroke-
 
 #intro{position:fixed;inset:0;z-index:100;background:#000;transition:opacity 1s,visibility 1s}
 #intro .fundo{position:absolute;inset:-30px;background:url(img/fundo.webp) center/cover;filter:blur(24px) brightness(.35)}
-#video{position:relative;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+#video{position:relative;width:100%;height:100%;object-fit:contain}
 #intro.fim{opacity:0;visibility:hidden}
 .ctrl{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));background:#071b33cc;color:#fff;border:1px solid var(--blue);border-radius:30px;padding:11px 22px;font:600 1rem Barlow,sans-serif;cursor:pointer;white-space:nowrap}
 #tocar{bottom:45%}[hidden]{display:none!important}
