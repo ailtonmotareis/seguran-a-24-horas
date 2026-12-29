@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Segurança 24 Horas | Instalação de câmeras</title>
-<meta name="claude:search" content="Site da Segurança 24 Horas, empresa de instalação de câmeras de segurança. Abre com um vídeo em tela cheia e mostra três modelos de câmera em preto e branco, serviços, galeria e pedido de orçamento pelo WhatsApp.">
+<meta name="claude:search" content="Site da Segurança 24 Horas, empresa de instalação de câmeras de segurança. Abre com um vídeo em tela cheia e, na página principal, um banner; mostra três modelos de câmera em preto e branco, serviços e pedido de orçamento pelo WhatsApp.">
 <meta name="description" content="Instalação profissional de câmeras de segurança para residências, comércios e empresas.">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -29,12 +29,13 @@
 </div>
 
 <header>
-  <a class="logo" href="#inicio"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5z"/><rect x="8.500" y="11" width="7" height="5.500" rx="1"/><path d="M10 11V9.500a2 2 0 014 0V11"/></svg><span>SEGURANÇA<b>24 HORAS</b></span></a>
+  <a class="logo" href="#top"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5z"/><rect x="8.500" y="11" width="7" height="5.500" rx="1"/><path d="M10 11V9.500a2 2 0 014 0V11"/></svg><span>SEGURANÇA<b>24 HORAS</b></span></a>
   <button id="menu" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
-  <nav><a href="#inicio">Início</a><a href="#cameras">Nossas Câmeras</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre Nós</a><a class="btn" href="#orcamento">Solicitar Orçamento</a></nav>
+  <nav><a href="#top">Início</a><a href="#cameras">Nossas Câmeras</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre Nós</a><a class="btn" href="#orcamento">Solicitar Orçamento</a></nav>
 </header>
 
 <main>
+<img id="banner" src="img/banner.webp" width="1672" height="941" alt="Segurança 24 Horas: monitore o que você mais ama, de qualquer lugar! Câmeras de alta definição, acesso pelo celular, tablet ou computador, visão noturna, alertas em tempo real e instalação profissional com suporte especializado.">
 <section id="inicio">
   <div><h1>PROTEJA O QUE MAIS IMPORTA!</h1>
   <p>Instalação profissional de câmeras de segurança para residências, comércios e empresas.</p>
@@ -60,8 +61,6 @@
   <p style="max-width:65ch">A Segurança 24 Horas instala câmeras de segurança em residências, comércios e empresas. Ajudamos você a escolher o modelo e a quantidade de câmeras para o seu espaço, fazemos a instalação e cuidamos da manutenção do sistema.</p>
 </section>
 
-<section id="galeria" class="sec2"><h2>Galeria</h2><div class="galeria" id="fotos"></div></section>
-
 <section id="orcamento" class="claro">
   <h2>PEÇA SEU ORÇAMENTO!</h2><p>Preencha os dados e envie a mensagem pronta pelo WhatsApp.</p>
   <form id="form">
@@ -81,7 +80,7 @@
 <footer>
   <div class="grid">
     <div><h3>SEGURANÇA 24 HORAS</h3><p>Instalação e manutenção de câmeras de segurança para residências, comércios e empresas.</p></div>
-    <div><h3>Navegação</h3><a href="#inicio">Início</a><a href="#cameras">Nossas Câmeras</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre Nós</a><a href="#orcamento">Solicitar Orçamento</a></div>
+    <div><h3>Navegação</h3><a href="#top">Início</a><a href="#cameras">Nossas Câmeras</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre Nós</a><a href="#orcamento">Solicitar Orçamento</a></div>
     <div><h3>Contato</h3><a class="zap fone" data-msg="Olá! Vim pelo site."></a></div>
   </div>
   <p class="frase">SEGURANÇA E TRANQUILIDADE PARA VOCÊ E SUA FAMÍLIA.</p>
@@ -89,7 +88,6 @@
 </footer>
 
 <a id="zap" class="zap" data-msg="Olá! Vim pelo site e quero falar com vocês." aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.700-5A9 9 0 118 19.300z"/><path d="M8.500 8c0 4 3.500 7.500 7.500 7.500l1-2-2.500-1-1 1c-1.500-.6-2.400-1.500-3-3l1-1-1-2.500z"/></svg></a>
-<dialog id="zoom"><img alt=""></dialog>
 
 <script src="script.js"></script>
 </body>

@@ -10,10 +10,8 @@ modelos.forEach(([n,tipo,f]) => {
   $("#modelos").insertAdjacentHTML("beforeend", `<article class="card"><h3>Modelo ${n}: ${tipo}</h3><div class="par">${fig("Preta","preta")}${fig("Branca","branca")}</div><a class="btn zap" data-msg="Olá! Tenho interesse no Modelo ${n} (${tipo}) e quero um orçamento.">QUERO UM ORÇAMENTO DESTE MODELO</a></article>`);
   ["preta","branca"].forEach(c => {
     $("#modelo").add(new Option(`Modelo ${n} (${tipo}), ${c}`));
-    $("#fotos").insertAdjacentHTML("beforeend", `<button type="button"><img src="img/${f}-${c}.webp" loading="lazy" alt="Modelo ${n}, câmera ${c}"></button>`);
   });
 });
-$("#fotos").insertAdjacentHTML("beforeend", '<button type="button" class="larga"><img src="img/central.webp" loading="lazy" alt="Central de monitoramento"></button>');
 
 const cam = '<path d="M3 7h13v7H3zM16 9l5-2v7l-5-2M7 14v5H3"/>';
 [["Instalação de câmeras de segurança","Posicionamento, fixação e configuração para cobrir os pontos importantes.",cam],
@@ -30,8 +28,6 @@ $("#ano").textContent = new Date().getFullYear();
 
 $("#menu").onclick = () => $("#menu").setAttribute("aria-expanded", $("nav").classList.toggle("aberto"));
 $("nav").onclick = e => { if (e.target.closest("a")) $("nav").classList.remove("aberto"); };
-$("#fotos").onclick = e => { const b = e.target.closest("button"); if (!b) return; const i = b.firstChild; $("#zoom img").src = i.src; $("#zoom img").alt = i.alt; $("#zoom").showModal(); };
-$("#zoom").onclick = () => $("#zoom").close();
 
 $("#enviar").onclick = () => {
   const f = $("#form"); if (!f.reportValidity()) return;
